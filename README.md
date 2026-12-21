@@ -1,4 +1,4 @@
-# Hi, I’m Palm
+# Anuthin Danoi
 
 I study veterinary medicine at Chulalongkorn University in Bangkok. I build tools for Thai creators, veterinary students and developers.
 
