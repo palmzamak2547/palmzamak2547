@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 216" width="1120" height="216" role="img" aria-labelledby="title desc">
+  <title id="title">From the clinic to the studio</title>
+  <desc id="desc">A stethoscope by a cat, a microphone with a heart and a terminal on a laptop share one continuous line.</desc>
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M0 28V0H28" fill="none" stroke="#eadecc" stroke-width="1"/>
+    </pattern>
+    <path id="spark" d="M0-14Q0 0 12 0Q0 0 0 14Q0 0-12 0Q0 0 0-14"/>
+  </defs>
+  <rect width="1120" height="216" rx="22" fill="#fff8ea"/>
+  <rect width="1120" height="216" rx="22" fill="url(#grid)"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <!-- A line runs under the three illustrations. -->
+    <path d="M0 153H76C101 153 103 176 129 176H287C317 176 318 127 338 127H353L363 109L376 150L391 61L405 163L419 115L427 127H447C487 127 476 176 511 176H654C685 176 671 106 708 106H726M773 106H828C869 106 825 175 888 175H1120" fill="none" stroke="#08746d" stroke-width="6"/>
+    <!-- Cat and stethoscope -->
+    <g stroke="#1b3a3c" stroke-width="5">
+      <path d="M119 114L127 49Q130 44 134 47L172 74Q195 69 212 76L247 51Q252 47 253 55L258 106C269 171 113 174 119 114Z" fill="#f6bc52"/>
+      <path d="M129 91L134 62L153 79M225 81L245 65L247 92" stroke="none" fill="#ef7055"/>
+      <path d="M148 111Q156 102 164 111M212 111Q220 102 228 111M176 126Q183 134 188 122Q194 134 201 126M183 117H193L188 122Z" fill="none" stroke-width="4"/>
+      <path d="M108 103L129 111M105 128L128 125M248 111L270 102M247 125L270 131" fill="none" stroke-width="4"/>
+      <path d="M58 40C29 41 35 111 74 111S117 41 91 40" fill="none"/>
+      <path d="M42 83Q74 142 105 83M74 110V132Q74 177 122 177H247Q285 177 285 138V99" stroke="#08746d" stroke-width="8" fill="none"/>
+      <path d="M55 39H61M88 39H94" stroke-width="12"/>
+      <circle cx="285" cy="82" r="17" fill="#fcfcf7"/><circle cx="285" cy="82" r="7" fill="#08746d" stroke="none"/>
+    </g>
+    <!-- Live microphone -->
+    <g stroke="#1b3a3c" stroke-width="6">
+      <path d="M507 84V92A53 53 0 0 0 613 92V84M560 145V175M531 175H589" fill="none"/>
+      <rect x="525" y="26" width="70" height="102" rx="35" fill="#fb704d"/>
+      <path d="M527 58H539M527 75H539M581 58H593M581 75H593" stroke-width="4"/>
+      <path d="M560 108C552 103 542 96 542 88C542 79 553 75 560 84C567 75 578 79 578 88C578 96 568 103 560 108Z" stroke="none" fill="#fff8ea"/>
+      <path d="M486 57L464 41M481 75H455M635 57L656 41M640 75H666" stroke="#ed9e29"/>
+    </g>
+    <!-- A short audio waveform becomes a terminal prompt. -->
+    <path d="M732 89V123M743 66V146M755 85V127M767 98V114" stroke-width="6" stroke="#08746d"/>
+    <g stroke="#1b3a3c" stroke-width="5">
+      <rect x="849" y="40" width="194" height="129" rx="12" fill="#86cec0"/>
+      <rect x="863" y="54" width="166" height="101" rx="5" fill="#1b3a3c"/>
+      <path d="M895 86L914 103L895 120M930 120H955" fill="none" stroke="#ffce6a" stroke-width="7"/>
+      <path d="M969 82H1003M969 97H986" fill="none" stroke="#89d6c7" stroke-width="6"/>
+      <path d="M828 163H1065Q1065 185 1041 185H852Q828 185 828 163Z" fill="#fff8ea"/>
+      <path d="M925 165H970" stroke-width="7"/>
+    </g>
+    <use href="#spark" x="310" y="36" fill="#ef7055"/>
+    <use href="#spark" x="649" y="141" fill="#ef7055"/>
+    <use href="#spark" x="1080" y="62" fill="#ecac36"/>
+  </g>
+</svg>
