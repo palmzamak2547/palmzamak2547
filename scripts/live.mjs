@@ -16,7 +16,36 @@ const headers = {
   'Content-Security-Policy': "default-src 'none'; script-src 'self'; connect-src 'self'; img-src 'self' data:; style-src 'unsafe-inline'; base-uri 'none'; frame-ancestors 'none'",
   'Referrer-Policy': 'no-referrer'
 }
-const client="// Refresh only an open, visible page. Leave the last confirmed time visible on failure.\nlet running=false\nasync function refresh() {\n  if(document.hidden||running)return\n  running=true\n  const message=document.getElementById('notice')\n  try {\n    const r=await fetch('/',{cache:'no-store',signal:AbortSignal.timeout(16000)})\n    if(!r.ok)throw Error('Unavailable')\n    const doc=new DOMParser().parseFromString(await r.text(),'text/html')\n    const info=doc.querySelector('#stamp')\n    if(!info)throw Error('Incomplete')\n    if(document.querySelector('#stamp').textContent!==info.textContent){\n      const next=Array.from(doc.querySelectorAll('#stamp,section,tbody'))\n      const old=Array.from(document.querySelectorAll('#stamp,section,tbody'))\n      if(next.length!==old.length)throw Error('Version changed')\n      if(!document.activeElement.closest('table,details')){const expanded=[...document.querySelectorAll('details')].map(d=>d.open);old.forEach((el,i)=>el.replaceWith(next[i]));document.querySelectorAll('details').forEach((d,i)=>{d.open=expanded[i]})}\n    }\n    message.textContent=r.headers.get('X-Chart-Status')==='current'?'Checks every minute while open.':'GitHub is unavailable. Showing the saved copy.'\n  }catch{message.textContent='Could not update. The last figures are still visible.'}\n  finally{running=false}\n}\nsetInterval(refresh,60000)\ndocument.addEventListener('visibilitychange',refresh)\n"
+const client=`// Refresh only an open, visible page. Leave the last confirmed time visible on failure.
+let running=false
+async function refresh() {
+  if(document.hidden||running)return
+  running=true
+  const message=document.getElementById('notice')
+  try {
+    const r=await fetch('/',{cache:'no-store',signal:AbortSignal.timeout(16000)})
+    if(!r.ok)throw Error('Unavailable')
+    const doc=new DOMParser().parseFromString(await r.text(),'text/html')
+    const info=doc.querySelector('#stamp')
+    if(!info)throw Error('Incomplete')
+    if(document.querySelector('#stamp').textContent!==info.textContent || document.querySelector('tbody').textContent!==doc.querySelector('tbody').textContent){
+      const next=Array.from(doc.querySelectorAll('#stamp,section,tbody'))
+      const old=Array.from(document.querySelectorAll('#stamp,section,tbody'))
+      if(next.length!==old.length)throw Error('Version changed')
+      const selected='details summary,tbody a'
+      const focused=[...document.querySelectorAll(selected)].indexOf(document.activeElement)
+      const expanded=[...document.querySelectorAll('details')].map(d=>d.open)
+      old.forEach((el,i)=>el.replaceWith(next[i]))
+      document.querySelectorAll('details').forEach((d,i)=>{d.open=expanded[i]})
+      if(focused>=0)document.querySelectorAll(selected)[focused]?.focus({preventScroll:true})
+    }
+    message.textContent=r.headers.get('X-Chart-Status')==='current'?'Checks every minute while open.':'GitHub is unavailable. Showing the saved copy.'
+  }catch{message.textContent='Could not update. The last figures are still visible.'}
+  finally{running=false}
+}
+setInterval(refresh,60000)
+document.addEventListener('visibilitychange',refresh)
+`
 const paths = new Set(['/','/refresh.js','/data.json','/activity.svg','/activity-mobile.svg','/languages.svg','/languages-mobile.svg'])
 
 async function read(url) {
