@@ -24,6 +24,7 @@ jobs:
         with:
           persist-credentials: false
       - run: node scripts/render.mjs --check
+      - run: node --test scripts/live.test.mjs
       - name: Rehearse a refresh without publishing
         if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
         env:
@@ -53,7 +54,7 @@ jobs:
         run: |
           node scripts/render.mjs
           node scripts/render.mjs --check
-          git add -- README.md data/activity.json activity.svg activity-mobile.svg languages.svg languages-mobile.svg
+          git add -- data/README.md data/activity.json activity.svg activity-mobile.svg languages.svg languages-mobile.svg
           git diff --cached --check
       - name: Publish only the generated files
         env:
