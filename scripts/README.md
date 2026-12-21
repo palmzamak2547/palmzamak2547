@@ -1,17 +1,18 @@
-# Draw the profile
+# Public project data
 
-From the root of this repository, run `node scripts/render.mjs` to redraw the four SVGs and the part of the README between the snapshot comments. Run `node scripts/render.mjs --check` to detect a mismatch. Both commands work offline with Node 22 or later.
+The profile embeds two SVGs from [the public data service](https://palm-project-graphs.palmzamak2547.workers.dev/). Each image carries its own UTC timestamp. The service checks the five public default branches, reuses a combined result for up to 30 seconds per edge location and asks GitHub to revalidate the image. [GitHub's image proxy](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/about-anonymized-urls) can keep an older copy. The separate data page checks every minute while visible.
 
-## Refresh a snapshot
+## Counting
 
-With GitHub CLI signed in, run `node scripts/collect.mjs`, then redraw. The default cutoff is yesterday in UTC. Pass a complete date such as `2026-12-20` to set the end of the commit series. This makes one GraphQL request for five named public projects. Stop if a project becomes private, moves, is archived or returns incomplete language data.
+- The chart covers nine calendar months in UTC. GitHub counts commits reachable from each default branch, including merges and all authors. These totals differ from personal contributions.
+- The [saved snapshot](../data/) supplies completed months. For open or missing periods, the service reads the public branch tip and checks the last page of the one-commit GitHub history query. A branch change selects a new cache key. Rewritten history in a closed month follows the next archive.
+- The language figure reports the largest language in each repository as a share of GitHub's detected bytes. Linguist can take time to refresh after a push.
+- A missing or partial result shows the last complete snapshot with its date. The service has a fixed allowlist. It receives no GitHub credential or webhook and forwards no visitor cookies or query strings.
 
-The nine calendar buckets count every author and include merges on the default branch. The last month can be partial. Language totals use GitHub’s detected bytes at collection time. The snapshot records the branch tips at that time. A past cutoff does not rewind the language totals or restore a rewritten branch.
+## Verify and maintain
 
-## Review
+Use Node 22.12 or later. Run `node --test scripts/live.test.mjs` and `node scripts/render.mjs --check` offline. The checks cover a new commit, pagination, source failure and unsupported requests.
 
-Check the dates and branch links, compare the table to the snapshot, then open both sizes of each chart. Keep the Golden’s outline on the night sky, leave room above each value and check that every language fits. Change the palette or illustration in `render.mjs`. The wide and phone versions share the same numbers. Open a pull request for the reviewed changes. No running service, personal token in the repo or scheduled commits are needed.
+The [workflow](../.github/workflows/charts.yml) updates the archive on the first UTC day of each month. A manual run rehearses collection with no push. To reproduce locally, authenticate GitHub CLI and run `node scripts/collect.mjs YYYY-MM-DD` with a completed UTC day, then `node scripts/render.mjs`. Review the data, monthly table, branch links and four SVGs. Historical cutoffs affect counts only.
 
-## Monthly update
-
-The [chart workflow](../.github/workflows/charts.yml) uses a standard public GitHub runner. On the first of each month it counts through the last complete UTC month and writes only the snapshot, the four images and the README. If the branch moves, the push stops. The workflow checks pull requests offline with read access. Run the workflow by hand on main to test a refresh without publishing anything.
+Edit `charts.mjs` for the visuals and `live.mjs` for the HTTP handler. The Worker runs these two modules with a bundled copy of `data/activity.json` as an offline fallback. Release from the owner account after testing. Keep the existing hostname and do not bind a production application domain. Test the live JSON and both SVG sizes through GitHub. To revert the live feed, use the relative SVG filenames from the archive.

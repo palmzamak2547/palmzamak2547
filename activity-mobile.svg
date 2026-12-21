@@ -1,85 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="580" viewBox="0 0 900 580" role="img" aria-labelledby="title desc">
-<title id="title">Public commits by month</title><desc id="desc">1 Apr 2026 to 20 Dec 2026. Apr 154, May 478, Jun 118, Jul 112, Aug 187, Sep 609, Oct 387, Nov 221, Dec 36.</desc>
-<defs><clipPath id="paper"><rect width="900" height="580" rx="28"/></clipPath></defs>
-<g clip-path="url(#paper)" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif">
-
-<defs>
-  <linearGradient id="dusk" x2="0%" y2="100%">
-    <stop stop-color="#0e3038"/><stop offset=".58" stop-color="#1f5858"/><stop offset="1" stop-color="#ffaa69"/>
-  </linearGradient>
-</defs>
-<rect width="900" height="480" fill="url(#dusk)"/>
-<circle cx="756" cy="111" r="71" fill="#ffe5a5"/>
-<path fill="#ffd896" d="M678 127h151l-4 9H676zM693 144h130l-8 12H698Z"/>
-<path d="M0 220L71 196 97 202 214 163 248 182 352 149 421 181 510 143 565 165 616 139 691 158 757 135 782 148 850 114 900 131V480H0Z" fill="#347173"/>
-<path fill="#215356" d="M-10 510L0 234L10 239L20 241L30 239L40 238L50 240L60 244L70 246L80 244L90 240L100 239L110 240L120 242L130 241L140 237L150 234L160 233L170 235L180 236L190 233L200 229L210 227L220 228L230 231L240 231L250 228L260 225L270 226L280 229L290 232L300 232L310 230L320 229L330 232L340 237L350 239L360 238L370 236L380 237L390 241L400 244L410 244L420 242L430 240L440 241L450 244L460 244L470 241L480 237L490 234L500 235L510 235L520 232L530 225L540 219L550 217L560 216L570 213L580 207L590 199L600 193L610 191L620 189L630 185L640 177L650 170L660 167L670 166L680 164L690 160L700 154L710 150L720 150L730 152L740 151L750 148L760 145L770 146L780 150L790 154L800 155L810 155L820 156L830 161L840 168L850 173L860 174L870 176L880 180L890 188L900 195L910 199L920 201L930 203L940 209L950 217V510Z"/>
-<path fill="#153e43" d="M-10 510L0 275l-3 1 8 -31 8 31L10 280l-3 1 8 -5 8 5L20 282l-3 1 8 -22 8 22L30 280l-3 1 8 -19 8 19L40 279l-3 1 8 -7 8 7L50 281l-3 1 8 -30 8 30L60 285l-3 1 8 -4 8 4L70 287l-3 1 8 -25 8 25L80 285l-3 1 8 -16 8 16L90 281l-3 1 8 -10 8 10L100 280l-3 1 8 -29 8 29L110 281l-3 1 8 -3 8 3L120 283l-3 1 8 -28 8 28L130 282l-3 1 8 -13 8 13L140 278l-3 1 8 -13 8 13L150 275l-3 1 8 -27 8 27L160 274l-3 1 8 -3 8 3L170 276l-3 1 8 -29 8 29L180 277l-3 1 8 -10 8 10L190 274l-3 1 8 -16 8 16L200 270l-3 1 8 -25 8 25L210 268l-3 1 8 -4 8 4L220 269l-3 1 8 -30 8 30L230 272l-3 1 8 -7 8 7L240 272l-3 1 8 -19 8 19L250 269l-3 1 8 -22 8 22L260 266l-3 1 8 -5 8 5L270 267l-3 1 8 -31 8 31L280 270l-3 1 8 -5 8 5L290 273l-3 1 8 -22 8 22L300 273l-3 1 8 -19 8 19L310 271l-3 1 8 -7 8 7L320 270l-3 1 8 -30 8 30L330 273l-3 1 8 -4 8 4L340 278l-3 1 8 -25 8 25L350 280l-3 1 8 -16 8 16L360 279l-3 1 8 -10 8 10L370 277l-3 1 8 -29 8 29L380 278l-3 1 8 -3 8 3L390 282l-3 1 8 -28 8 28L400 285l-3 1 8 -13 8 13L410 285l-3 1 8 -13 8 13L420 283l-3 1 8 -27 8 27L430 281l-3 1 8 -3 8 3L440 282l-3 1 8 -29 8 29L450 285l-3 1 8 -10 8 10L460 285l-3 1 8 -16 8 16L470 282l-3 1 8 -25 8 25L480 278l-3 1 8 -4 8 4L490 275l-3 1 8 -30 8 30L500 276l-3 1 8 -7 8 7L510 276l-3 1 8 -19 8 19L520 273l-3 1 8 -22 8 22L530 266l-3 1 8 -5 8 5L540 260l-3 1 8 -31 8 31L550 258l-3 1 8 -5 8 5L560 257l-3 1 8 -22 8 22L570 254l-3 1 8 -19 8 19L580 248l-3 1 8 -7 8 7L590 240l-3 1 8 -30 8 30L600 234l-3 1 8 -4 8 4L610 232l-3 1 8 -25 8 25L620 230l-3 1 8 -16 8 16L630 226l-3 1 8 -10 8 10L640 218l-3 1 8 -29 8 29L650 211l-3 1 8 -3 8 3L660 208l-3 1 8 -28 8 28L670 207l-3 1 8 -13 8 13L680 205l-3 1 8 -13 8 13L690 201l-3 1 8 -27 8 27L700 195l-3 1 8 -3 8 3L710 191l-3 1 8 -29 8 29L720 191l-3 1 8 -10 8 10L730 193l-3 1 8 -16 8 16L740 192l-3 1 8 -25 8 25L750 189l-3 1 8 -4 8 4L760 186l-3 1 8 -30 8 30L770 187l-3 1 8 -7 8 7L780 191l-3 1 8 -19 8 19L790 195l-3 1 8 -22 8 22L800 196l-3 1 8 -5 8 5L810 196l-3 1 8 -31 8 31L820 197l-3 1 8 -5 8 5L830 202l-3 1 8 -23 8 23L840 209l-3 1 8 -19 8 19L850 214l-3 1 8 -7 8 7L860 215l-3 1 8 -30 8 30L870 217l-3 1 8 -4 8 4L880 221l-3 1 8 -25 8 25L890 229l-3 1 8 -16 8 16L900 236l-3 1 8 -10 8 10L910 240l-3 1 8 -29 8 29L920 242l-3 1 8 -3 8 3L930 244l-3 1 8 -28 8 28L940 250l-3 1 8 -13 8 13L950 258l-3 1 8 -13 8 13V510Z"/>
-<path fill="#0b2d36" d="M-10 510L0 327l-3 1 8 -48 8 48L10 332l-3 1 8 -8 8 8L20 334l-3 1 8 -35 8 35L30 332l-3 1 8 -30 8 30L40 331l-3 1 8 -11 8 11L50 333l-3 1 8 -48 8 48L60 337l-3 1 8 -6 8 6L70 339l-3 1 8 -40 8 40L80 337l-3 1 8 -25 8 25L90 333l-3 1 8 -15 8 15L100 332l-3 1 8 -46 8 46L110 333l-3 1 8 -5 8 5L120 335l-3 1 8 -43 8 43L130 334l-3 1 8 -20 8 20L140 330l-3 1 8 -20 8 20L150 327l-3 1 8 -43 8 43L160 326l-3 1 8 -5 8 5L170 328l-3 1 8 -46 8 46L180 329l-3 1 8 -15 8 15L190 326l-3 1 8 -25 8 25L200 322l-3 1 8 -39 8 39L210 320l-3 1 8 -6 8 6L220 321l-3 1 8 -48 8 48L230 324l-3 1 8 -11 8 11L240 324l-3 1 8 -30 8 30L250 321l-3 1 8 -35 8 35L260 318l-3 1 8 -8 8 8L270 319l-3 1 8 -48 8 48L280 322l-3 1 8 -8 8 8L290 325l-3 1 8 -35 8 35L300 325l-3 1 8 -30 8 30L310 323l-3 1 8 -11 8 11L320 322l-3 1 8 -48 8 48L330 325l-3 1 8 -6 8 6L340 330l-3 1 8 -40 8 40L350 332l-3 1 8 -25 8 25L360 331l-3 1 8 -16 8 16L370 329l-3 1 8 -46 8 46L380 330l-3 1 8 -5 8 5L390 334l-3 1 8 -43 8 43L400 337l-3 1 8 -20 8 20L410 337l-3 1 8 -20 8 20L420 335l-3 1 8 -43 8 43L430 333l-3 1 8 -5 8 5L440 334l-3 1 8 -46 8 46L450 337l-3 1 8 -15 8 15L460 337l-3 1 8 -25 8 25L470 334l-3 1 8 -39 8 39L480 330l-3 1 8 -6 8 6L490 327l-3 1 8 -48 8 48L500 328l-3 1 8 -11 8 11L510 328l-3 1 8 -30 8 30L520 325l-3 1 8 -35 8 35L530 318l-3 1 8 -8 8 8L540 312l-3 1 8 -48 8 48L550 310l-3 1 8 -8 8 8L560 309l-3 1 8 -35 8 35L570 306l-3 1 8 -30 8 30L580 300l-3 1 8 -11 8 11L590 292l-3 1 8 -48 8 48L600 286l-3 1 8 -6 8 6L610 284l-3 1 8 -40 8 40L620 282l-3 1 8 -25 8 25L630 278l-3 1 8 -16 8 16L640 270l-3 1 8 -46 8 46L650 263l-3 1 8 -5 8 5L660 260l-3 1 8 -43 8 43L670 259l-3 1 8 -20 8 20L680 257l-3 1 8 -20 8 20L690 253l-3 1 8 -43 8 43L700 247l-3 1 8 -5 8 5L710 243l-3 1 8 -46 8 46L720 243l-3 1 8 -15 8 15L730 245l-3 1 8 -25 8 25L740 244l-3 1 8 -39 8 39L750 241l-3 1 8 -6 8 6L760 238l-3 1 8 -48 8 48L770 239l-3 1 8 -11 8 11L780 243l-3 1 8 -31 8 31L790 247l-3 1 8 -35 8 35L800 248l-3 1 8 -8 8 8L810 248l-3 1 8 -48 8 48L820 249l-3 1 8 -8 8 8L830 254l-3 1 8 -35 8 35L840 261l-3 1 8 -30 8 30L850 266l-3 1 8 -12 8 12L860 267l-3 1 8 -48 8 48L870 269l-3 1 8 -6 8 6L880 273l-3 1 8 -40 8 40L890 281l-3 1 8 -25 8 25L900 288l-3 1 8 -16 8 16L910 292l-3 1 8 -46 8 46L920 294l-3 1 8 -5 8 5L930 296l-3 1 8 -43 8 43L940 302l-3 1 8 -20 8 20L950 310l-3 1 8 -20 8 20V510Z"/>
-<path transform="translate(351 48) scale(0.65)" fill="#ffe6a3" d="M0 -11Q1 -1 9 0Q1 1 0 11Q-1 1 -9 0Q-1 -1 0 -11Z"/><path transform="translate(425 95) scale(1)" fill="#ffe6a3" d="M0 -11Q1 -1 9 0Q1 1 0 11Q-1 1 -9 0Q-1 -1 0 -11Z"/><path transform="translate(495 50) scale(0.55)" fill="#ffe6a3" d="M0 -11Q1 -1 9 0Q1 1 0 11Q-1 1 -9 0Q-1 -1 0 -11Z"/><path transform="translate(584 22) scale(0.64)" fill="#ffe6a3" d="M0 -11Q1 -1 9 0Q1 1 0 11Q-1 1 -9 0Q-1 -1 0 -11Z"/><path transform="translate(635 94) scale(0.75)" fill="#ffe6a3" d="M0 -11Q1 -1 9 0Q1 1 0 11Q-1 1 -9 0Q-1 -1 0 -11Z"/><path transform="translate(850 52) scale(0.85)" fill="#ffe6a3" d="M0 -11Q1 -1 9 0Q1 1 0 11Q-1 1 -9 0Q-1 -1 0 -11Z"/><path transform="translate(804 25) scale(0.38)" fill="#ffe6a3" d="M0 -11Q1 -1 9 0Q1 1 0 11Q-1 1 -9 0Q-1 -1 0 -11Z"/><path transform="translate(288 28) scale(0.4)" fill="#ffe6a3" d="M0 -11Q1 -1 9 0Q1 1 0 11Q-1 1 -9 0Q-1 -1 0 -11Z"/><path transform="translate(862 129) scale(0.38)" fill="#ffe6a3" d="M0 -11Q1 -1 9 0Q1 1 0 11Q-1 1 -9 0Q-1 -1 0 -11Z"/><path transform="translate(360 127) scale(0.44)" fill="#ffe6a3" d="M0 -11Q1 -1 9 0Q1 1 0 11Q-1 1 -9 0Q-1 -1 0 -11Z"/><path transform="translate(468 132) scale(0.4)" fill="#ffe6a3" d="M0 -11Q1 -1 9 0Q1 1 0 11Q-1 1 -9 0Q-1 -1 0 -11Z"/>
-<g transform="translate(547 35) scale(.92)">
-<g stroke="#182f37" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
-  <path fill="#ffb343" d="M173 61C198 52 210 30 225 10 222 21 222 21 223 22 237 8 248 6 253 7 251 13 249 15 245 20 258 15 263 17 267 20 244 27 245 57 218 67L226 70C210 79 189 78 176 74Z"/>
-  <path fill="#ffe7a2" stroke="none" d="M205 56C233 42 234 17 260 20 241 28 241 59 214 64L221 69 200 66Z"/>
-  <path fill="#c76c26" d="M105 91C90 104 74 114 66 136 37 143 49 119 61 119L77 92ZM168 92L175 115Q178 123 167 124L146 131C135 132 136 114 149 113L154 112 143 92Z"/>
-  <path fill="#ffc34f" d="M62 68C78 51 95 49 126 53 160 57 172 43 191 58 210 75 201 89 203 94L234 106C257 102 256 121 238 122L197 119 185 116 166 98C154 103 145 99 133 101 111 105 103 120 82 114L49 103 24 103C17 117 2 111 6 97 13 78 39 88 59 85Z"/>
-  <path fill="#ffecaf" stroke="none" d="M13 96C18 93 31 91 44 95 60 98 68 99 75 93L86 70 150 94C113 94 111 119 80 111L48 101 21 101C17 113 4 110 9 98L12 103Z"/>
-  <path d="M155 85Q154 97 169 100M237 116Q244 114 244 119M16 105Q15 99 19 98" fill="none" stroke-width="3"/>
-  <path fill="#ff715d" d="M87 51C95 34 118 45 136 27L131 40 148 39C136 54 109 60 94 59L130 66 119 70 125 79 87 64Z"/>
-  <path fill="#ffcf66" d="M62 14C78 11 92 18 97 36L102 55 94 52C93 73 80 82 62 81L47 90 49 82C26 87 11 74 11 51L28 48C29 31 39 22 50 19L44 13 57 14 57 8Z"/>
-  <path fill="#fff1be" stroke="none" d="M18 63C24 65 28 49 44 53 68 57 73 68 88 57 87 73 70 78 60 78L51 84 53 78C35 82 20 76 18 63Z"/>
-  <path fill="#e99031" d="M76 27C85 17 96 21 107 28 121 36 137 26 141 36 144 47 135 59 116 61 105 63 90 55 83 48"/>
-  <path fill="#ed6351" d="M33 68C32 84 41 93 51 83L58 68Z"/>
-  <path d="M29 59Q32 76 56 65M46 43Q51 33 59 42M13 52Q21 46 31 50L23 59Q17 62 13 52" fill="#182f37"/>
-  <path fill="none" d="M16 53L22 52" stroke="#ffedbe" stroke-width="2.4"/>
-  <ellipse cx="64" cy="52" rx="7" ry="4" stroke="none" fill="#ff9661"/>
-</g></g>
-<text x="42" y="86" fill="#fff6d7" font-size="84" font-weight="780" letter-spacing="-2">2,302</text>
-<text x="45" y="144" fill="#e3fff5" font-size="44" font-weight="500">public commits</text>
-<rect y="407" width="900" height="173" fill="#0b2d36"/><path d="M32 408H867" stroke="#7fb4a9" stroke-width="2"/>
-<g transform="translate(74 407)" text-anchor="middle">
-    <rect x="-28" y="-46.53" width="56" height="46.53" rx="7" fill="#91e1c5"/>
-    <text y="-60.53" font-size="41" fill="#fff9ea" font-weight="700">154</text>
-    <text y="63" font-size="40" fill="#fff6d7" font-weight="550">Apr</text>
-  </g>
-<g transform="translate(168 407)" text-anchor="middle">
-    <rect x="-28" y="-144.42" width="56" height="144.42" rx="7" fill="#91e1c5"/>
-    <text y="-158.42" font-size="41" fill="#fff9ea" font-weight="700">478</text>
-    <text y="63" font-size="40" fill="#fff6d7" font-weight="550">May</text>
-  </g>
-<g transform="translate(262 407)" text-anchor="middle">
-    <rect x="-28" y="-35.65" width="56" height="35.65" rx="7" fill="#91e1c5"/>
-    <text y="-49.65" font-size="41" fill="#fff9ea" font-weight="700">118</text>
-    <text y="63" font-size="40" fill="#fff6d7" font-weight="550">Jun</text>
-  </g>
-<g transform="translate(356 407)" text-anchor="middle">
-    <rect x="-28" y="-33.84" width="56" height="33.84" rx="7" fill="#91e1c5"/>
-    <text y="-47.84" font-size="41" fill="#fff9ea" font-weight="700">112</text>
-    <text y="63" font-size="40" fill="#fff6d7" font-weight="550">Jul</text>
-  </g>
-<g transform="translate(450 407)" text-anchor="middle">
-    <rect x="-28" y="-56.50" width="56" height="56.50" rx="7" fill="#91e1c5"/>
-    <text y="-70.50" font-size="41" fill="#fff9ea" font-weight="700">187</text>
-    <text y="63" font-size="40" fill="#fff6d7" font-weight="550">Aug</text>
-  </g>
-<g transform="translate(544 407)" text-anchor="middle">
-    <rect x="-28" y="-184.00" width="56" height="184.00" rx="7" fill="#ffb749"/>
-    <text y="-198.00" font-size="41" fill="#fff9ea" font-weight="700">609</text>
-    <text y="63" font-size="40" fill="#fff6d7" font-weight="550">Sep</text>
-  </g>
-<g transform="translate(638 407)" text-anchor="middle">
-    <rect x="-28" y="-116.93" width="56" height="116.93" rx="7" fill="#91e1c5"/>
-    <text y="-130.93" font-size="41" fill="#fff9ea" font-weight="700">387</text>
-    <text y="63" font-size="40" fill="#fff6d7" font-weight="550">Oct</text>
-  </g>
-<g transform="translate(732 407)" text-anchor="middle">
-    <rect x="-28" y="-66.77" width="56" height="66.77" rx="7" fill="#91e1c5"/>
-    <text y="-80.77" font-size="41" fill="#fff9ea" font-weight="700">221</text>
-    <text y="63" font-size="40" fill="#fff6d7" font-weight="550">Nov</text>
-  </g>
-<g transform="translate(826 407)" text-anchor="middle">
-    <rect x="-28" y="-10.88" width="56" height="10.88" rx="7" fill="#91e1c5"/>
-    <text y="-24.88" font-size="41" fill="#fff9ea" font-weight="700">36</text>
-    <text y="63" font-size="40" fill="#fff6d7" font-weight="550">Dec</text>
-  </g>
-<text x="450" y="538" text-anchor="middle" fill="#e3fff5" font-size="39">1 Apr 2026 to 20 Dec 2026</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="442" viewBox="0 0 900 442" role="img" aria-label="2,302 commits">
+<title>2,302 commits</title>
+<desc>1 Apr 2026 to 20 Dec 2026. Apr 154, May 478, Jun 118, Jul 112, Aug 187, Sep 609, Oct 387, Nov 221, Dec 36. Saved through 2026-12-20 UTC.</desc>
+<style>
+.paper{fill:#fff}.ink{fill:#1f2933}.muted{fill:#53616d}.bar{fill:#217368}.partial{fill:#a95821}.rule{fill:#cdd6dc}.track{fill:#e6ebef}
+@media(prefers-color-scheme:dark){
+.paper{fill:#0d1117}.ink{fill:#e6edf3}.muted{fill:#abbac7}.bar{fill:#75c8b0}.partial{fill:#f4b274}.rule{fill:#465563}.track{fill:#303b44}
+}
+</style>
+<rect width="100%" height="100%" class="paper"/>
+<g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="1" y="48" font-size="52" font-weight="660" text-anchor="start" class="ink">2,302 commits</text>
+<text x="898" y="46" font-size="33" font-weight="500" text-anchor="end" class="muted">5 projects</text>
+<text x="1" y="102" font-size="34" font-weight="500" text-anchor="start" class="muted">Saved through 2026-12-20 UTC</text>
+<text x="898" y="102" font-size="32" font-weight="600" text-anchor="end" class="partial">Dec to date</text>
+<text x="50" y="312.22" font-size="39" font-weight="600" text-anchor="middle" class="ink">154</text>
+<rect x="17" y="325.22" width="66" height="46.78" rx="2" class="bar"/>
+<text x="50" y="435" font-size="39" font-weight="500" text-anchor="middle" class="muted">Apr</text>
+<text x="150" y="213.79" font-size="39" font-weight="600" text-anchor="middle" class="ink">478</text>
+<rect x="117" y="226.79" width="66" height="145.21" rx="2" class="bar"/>
+<text x="150" y="435" font-size="39" font-weight="500" text-anchor="middle" class="muted">May</text>
+<text x="250" y="323.15" font-size="39" font-weight="600" text-anchor="middle" class="ink">118</text>
+<rect x="217" y="336.15" width="66" height="35.85" rx="2" class="bar"/>
+<text x="250" y="435" font-size="39" font-weight="500" text-anchor="middle" class="muted">Jun</text>
+<text x="350" y="324.98" font-size="39" font-weight="600" text-anchor="middle" class="ink">112</text>
+<rect x="317" y="337.98" width="66" height="34.02" rx="2" class="bar"/>
+<text x="350" y="435" font-size="39" font-weight="500" text-anchor="middle" class="muted">Jul</text>
+<text x="450" y="302.19" font-size="39" font-weight="600" text-anchor="middle" class="ink">187</text>
+<rect x="417" y="315.19" width="66" height="56.81" rx="2" class="bar"/>
+<text x="450" y="435" font-size="39" font-weight="500" text-anchor="middle" class="muted">Aug</text>
+<text x="550" y="174" font-size="39" font-weight="600" text-anchor="middle" class="ink">609</text>
+<rect x="517" y="187" width="66" height="185" rx="2" class="bar"/>
+<text x="550" y="435" font-size="39" font-weight="500" text-anchor="middle" class="muted">Sep</text>
+<text x="650" y="241.44" font-size="39" font-weight="600" text-anchor="middle" class="ink">387</text>
+<rect x="617" y="254.44" width="66" height="117.56" rx="2" class="bar"/>
+<text x="650" y="435" font-size="39" font-weight="500" text-anchor="middle" class="muted">Oct</text>
+<text x="750" y="291.87" font-size="39" font-weight="600" text-anchor="middle" class="ink">221</text>
+<rect x="717" y="304.87" width="66" height="67.13" rx="2" class="bar"/>
+<text x="750" y="435" font-size="39" font-weight="500" text-anchor="middle" class="muted">Nov</text>
+<text x="850" y="348.06" font-size="39" font-weight="600" text-anchor="middle" class="ink">36</text>
+<rect x="817" y="361.06" width="66" height="10.94" rx="2" class="partial"/>
+<text x="850" y="435" font-size="39" font-weight="500" text-anchor="middle" class="muted">Dec</text>
+<rect y="372" width="900" height="1.5" class="rule"/>
 </g></svg>
