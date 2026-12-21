@@ -2,7 +2,7 @@
 
 I study veterinary medicine at Chulalongkorn University in Bangkok. I build tools for Thai creators, veterinary students and developers.
 
-<img src="workbench.svg" width="100%" alt="A cat and stethoscope, a live microphone and a laptop connected by a sound wave.">
+<img src="workbench.svg" width="100%" alt="A Golden Retriever and stethoscope, a live microphone and a laptop connected by a sound wave.">
 
 ## Try something I’ve built
 

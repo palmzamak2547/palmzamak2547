@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 216" width="1120" height="216" role="img" aria-labelledby="title desc">
   <title id="title">From the clinic to the studio</title>
-  <desc id="desc">A stethoscope by a cat, a microphone with a heart and a terminal on a laptop share one continuous line.</desc>
+  <desc id="desc">A stethoscope by a Golden Retriever, a microphone with a heart and a terminal on a laptop share one continuous line.</desc>
   <defs>
     <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
       <path d="M0 28V0H28" fill="none" stroke="#eadecc" stroke-width="1"/>
@@ -12,12 +12,17 @@
   <g stroke-linecap="round" stroke-linejoin="round">
     <!-- A line runs under the three illustrations. -->
     <path d="M0 153H76C101 153 103 176 129 176H287C317 176 318 127 338 127H353L363 109L376 150L391 61L405 163L419 115L427 127H447C487 127 476 176 511 176H654C685 176 671 106 708 106H726M773 106H828C869 106 825 175 888 175H1120" fill="none" stroke="#08746d" stroke-width="6"/>
-    <!-- Cat and stethoscope -->
+    <!-- Golden Retriever and stethoscope -->
     <g stroke="#1b3a3c" stroke-width="5">
-      <path d="M119 114L127 49Q130 44 134 47L172 74Q195 69 212 76L247 51Q252 47 253 55L258 106C269 171 113 174 119 114Z" fill="#f6bc52"/>
-      <path d="M129 91L134 62L153 79M225 81L245 65L247 92" stroke="none" fill="#ef7055"/>
-      <path d="M148 111Q156 102 164 111M212 111Q220 102 228 111M176 126Q183 134 188 122Q194 134 201 126M183 117H193L188 122Z" fill="none" stroke-width="4"/>
-      <path d="M108 103L129 111M105 128L128 125M248 111L270 102M247 125L270 131" fill="none" stroke-width="4"/>
+      <g transform="rotate(-8 189 98)">
+        <path d="M155 52Q127 49 117 75L111 110Q108 134 129 137L150 125M219 53Q245 47 257 77L266 112Q269 139 247 139L225 124" fill="#e78a39"/>
+        <path d="M141 76C147 51 168 42 180 42L167 31Q181 28 195 39Q203 30 217 33L212 44Q239 54 237 89C262 157 122 165 137 102Z" fill="#ffc664"/>
+        <path d="M155 109Q164 94 187 94Q210 94 220 109C229 140 153 153 155 109Z" fill="#fff1d5" stroke="none"/>
+        <path d="M176 120V130C176 151 199 151 199 130V119" fill="#fa755b" stroke-width="4"/>
+        <path d="M167 115Q176 129 187 114Q199 129 209 115" fill="none" stroke-width="4"/>
+        <path d="M177 104Q187 100 197 104Q198 112 187 114Q176 111 177 104Z" fill="#1b3a3c"/>
+        <path d="M155 86Q163 75 170 85M203 85Q211 75 219 86" fill="none"/>
+      </g>
       <path d="M58 40C29 41 35 111 74 111S117 41 91 40" fill="none"/>
       <path d="M42 83Q74 142 105 83M74 110V132Q74 177 122 177H247Q285 177 285 138V99" stroke="#08746d" stroke-width="8" fill="none"/>
       <path d="M55 39H61M88 39H94" stroke-width="12"/>
