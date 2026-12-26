@@ -8,7 +8,7 @@ I study veterinary medicine at Chulalongkorn University in Bangkok and build sof
 
 [**Tipjai**](https://tipjai.com/) connects live donations to [OBS alerts](https://docs.tipjai.com/guides/obs) and [Thai speech](https://research.tipjai.com/en/voice-lab/#listen).
 
-[A Thai tip alert has two readers](https://anuthindanoi.com/writing/thai-tip-alert/) · A small design test for live streams, with [eight rehearsals in Thai](https://tipjai.github.io/soundcheck/).
+I wrote about [testing Thai donation alerts on a phone](https://anuthindanoi.com/writing/thai-tip-alert/). The [Thai setup guide](https://tipjai.github.io/soundcheck/) covers OBS, voice settings and more.
 
 [**VetMock**](https://vetmock.com/) helps veterinary students practise exam questions in Thai. [Source](https://github.com/palmzamak2547/vet-mock)
 
