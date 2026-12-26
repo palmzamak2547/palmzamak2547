@@ -8,6 +8,8 @@ I study veterinary medicine at Chulalongkorn University in Bangkok and build sof
 
 [**Tipjai**](https://tipjai.com/) connects live donations to [OBS alerts](https://docs.tipjai.com/guides/obs) and [Thai speech](https://research.tipjai.com/en/voice-lab/#listen).
 
+[A Thai tip alert has two readers](https://anuthindanoi.com/writing/thai-tip-alert/) · A small design test for live streams, with [eight rehearsals in Thai](https://tipjai.github.io/soundcheck/).
+
 [**VetMock**](https://vetmock.com/) helps veterinary students practise exam questions in Thai. [Source](https://github.com/palmzamak2547/vet-mock)
 
 [**Athene**](https://github.com/palmzamak2547/athene-cli) brings coding tools to the terminal and [desktop](https://github.com/palmzamak2547/athene-desktop). [Athene Design](https://github.com/palmzamak2547/athene-design) generates interfaces from prompts.
