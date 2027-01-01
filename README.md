@@ -1,5 +1,7 @@
 # Anuthin Danoi
 
+[อนุทิน ดาน้อย](https://anuthindanoi.com/th/) (ปาล์ม, Palm)
+
 I study veterinary medicine at Chulalongkorn University in Bangkok and build software for Thai creators and veterinary students.
 
 [Portfolio](https://anuthindanoi.com/) &nbsp;&nbsp; [Tipjai on GitHub](https://github.com/Tipjai)
