@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="442" viewBox="0 0 900 442" role="img" aria-label="2,302 commits">
-<title>2,302 commits</title>
-<desc>1 Apr 2026 to 20 Dec 2026. Apr 154, May 478, Jun 118, Jul 112, Aug 187, Sep 609, Oct 387, Nov 221, Dec 36. Saved through 2026-12-20 UTC.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="442" viewBox="0 0 900 442" role="img" aria-label="2,460 commits">
+<title>2,460 commits</title>
+<desc>1 Apr 2026 to 31 Dec 2026. Apr 154, May 478, Jun 118, Jul 112, Aug 187, Sep 609, Oct 387, Nov 221, Dec 194. Saved through 2026-12-31 UTC.</desc>
 <style>
 .paper{fill:#fff}.ink{fill:#1f2933}.muted{fill:#53616d}.bar{fill:#217368}.partial{fill:#a95821}.rule{fill:#cdd6dc}.track{fill:#e6ebef}
 @media(prefers-color-scheme:dark){
@@ -9,10 +9,10 @@
 </style>
 <rect width="100%" height="100%" class="paper"/>
 <g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" style="font-variant-numeric:tabular-nums">
-<text x="1" y="48" font-size="52" font-weight="660" text-anchor="start" class="ink">2,302 commits</text>
+<text x="1" y="48" font-size="52" font-weight="660" text-anchor="start" class="ink">2,460 commits</text>
 <text x="898" y="46" font-size="33" font-weight="500" text-anchor="end" class="muted">5 projects</text>
-<text x="1" y="102" font-size="34" font-weight="500" text-anchor="start" class="muted">Saved through 2026-12-20 UTC</text>
-<text x="898" y="102" font-size="32" font-weight="600" text-anchor="end" class="partial">Dec to date</text>
+<text x="1" y="102" font-size="34" font-weight="500" text-anchor="start" class="muted">Saved through 2026-12-31 UTC</text>
+<text x="898" y="102" font-size="32" font-weight="600" text-anchor="end" class="muted">Full months</text>
 <text x="50" y="312.22" font-size="39" font-weight="600" text-anchor="middle" class="ink">154</text>
 <rect x="17" y="325.22" width="66" height="46.78" rx="2" class="bar"/>
 <text x="50" y="435" font-size="39" font-weight="500" text-anchor="middle" class="muted">Apr</text>
@@ -37,8 +37,8 @@
 <text x="750" y="291.87" font-size="39" font-weight="600" text-anchor="middle" class="ink">221</text>
 <rect x="717" y="304.87" width="66" height="67.13" rx="2" class="bar"/>
 <text x="750" y="435" font-size="39" font-weight="500" text-anchor="middle" class="muted">Nov</text>
-<text x="850" y="348.06" font-size="39" font-weight="600" text-anchor="middle" class="ink">36</text>
-<rect x="817" y="361.06" width="66" height="10.94" rx="2" class="partial"/>
+<text x="850" y="300.07" font-size="39" font-weight="600" text-anchor="middle" class="ink">194</text>
+<rect x="817" y="313.07" width="66" height="58.93" rx="2" class="bar"/>
 <text x="850" y="435" font-size="39" font-weight="500" text-anchor="middle" class="muted">Dec</text>
 <rect y="372" width="900" height="1.5" class="rule"/>
 </g></svg>
